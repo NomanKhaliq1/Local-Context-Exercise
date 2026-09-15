@@ -1,0 +1,14 @@
+{
+  "title": "Local Context Exercise",
+  "description": "Python exercise on function scope and local variables.",
+  "techTags": [
+    "Python"
+  ],
+  "source": "github",
+  "category": "Education",
+  "live_url": "",
+  "repo_name": "Local-Context-Exercise",
+  "repo_link": true,
+  "image": "",
+  "fetch": false
+}
